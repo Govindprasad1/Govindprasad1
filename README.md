@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Govind Prasad</h1>
-<h3 align="center">AI/ML Engineer | NLP & Generative AI | Data science
+<h3 align="center">AI/ML Engineer | NLP & Generative AI | Data Science
 
 <p align="center">
   <a href="https://www.linkedin.com/in/govind-prasad-1a510b227/" target="_blank">
